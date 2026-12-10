@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/mit-manipal-resume-template?ref=github)
 
-![MIT Manipal Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-c45e-7737-a2eb-ee04257323dd/1796801435924.webp)
+![MIT Manipal Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-c45e-7737-a2eb-ee04257323dd/1796801435924.webp)
 
 [Download the sample PDF](mit-manipal-resume-template.pdf)
 
